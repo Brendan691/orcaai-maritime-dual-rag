@@ -28,7 +28,7 @@ python tools/check_checksums.py
 python tools/reproduce_key_numbers.py
 ```
 
-The second script recomputes the primary contrast, interaction, and equivalence tests from the public per-query scores and compares them with the paper's values.
+The second script recomputes the main contrast, interaction, and equivalence tests from the public per-query scores and compares them with the paper's values.
 
 ## License and citation
 
